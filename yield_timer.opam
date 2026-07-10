@@ -19,6 +19,9 @@ depends: [
   "dune"                   {>= "3.17.0"}
 ]
 available: arch != "x86_32"
+conflicts: [
+  "oxcaml-compiler" {< "5.2.0minus39"}
+]
 synopsis: "Helpers for periodically yielding control to Async during long synchronous tasks"
 description: "
 Yield_timer is a single-module library that makes it easier for functions
